@@ -1,0 +1,528 @@
+<!-- @format -->
+
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Лабораторна робота №7</title>
+		<link
+			rel="stylesheet"
+			href="./main.css"
+		/>
+	</head>
+	<body>
+		<main class="site-main">
+			<div class="site-main__container">
+				<header class="site-main__header header">
+					<input
+						type="checkbox"
+						id="view-type"
+					/>
+					<label
+						for="view-type"
+						class="header__view-type header__view-type--cards"
+						title="Плитка"
+					>
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							viewBox="0 0 24 24"
+							width="24"
+							class="header__icon"
+						>
+							<path
+								fill="#000"
+								d="M9 13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm10 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM9 3a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm10 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
+							/>
+						</svg>
+						<span>Плитка</span>
+					</label>
+					<label
+						for="view-type"
+						class="header__view-type header__view-type--list"
+						title="Список"
+					>
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							viewBox="0 0 24 24"
+							width="24"
+							class="header__icon"
+						>
+							<path
+								fill="#000"
+								d="M7 13a2 2 0 0 1 1.995 1.85L9 15v3a2 2 0 0 1-1.85 1.995L7 20H4a2 2 0 0 1-1.995-1.85L2 18v-3a2 2 0 0 1 1.85-1.995L4 13zm9 4a1 1 0 0 1 .117 1.993L16 19h-4a1 1 0 0 1-.117-1.993L12 17zm4-4a1 1 0 1 1 0 2h-8a1 1 0 1 1 0-2zM7 3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm9 4a1 1 0 0 1 .117 1.993L16 9h-4a1 1 0 0 1-.117-1.993L12 7zm4-4a1 1 0 0 1 .117 1.993L20 5h-8a1 1 0 0 1-.117-1.993L12 3z"
+							/>
+						</svg>
+						<span>Список</span>
+					</label>
+				</header>
+				<section class="site-main__goods goods">
+					<article
+						title="Рідкий засіб для миття посуду Fairy Ягідна свіжість 500 мл"
+						class="goods__card product product--1"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/fairy-yahidna-svizhist.webp"
+									alt="Рідкий засіб для миття посуду Fairy Ягідна свіжість 500 мл"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Рідкий засіб для миття посуду Fairy Ягідна
+								свіжість 500 мл
+							</a>
+							<a
+								href="#"
+								class="product__category"
+							>
+								Рідини для миття посуду
+							</a>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-1-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-1-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-1-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-1-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-1-rate"
+										checked
+									/>
+								</label>
+							</span>
+							<strong class="product__price"> 22 грн.</strong>
+						</div>
+						<p class="product__description">
+							Fairy - економний рідкий засіб для миття посуду з
+							ароматом ягід. Може використовуватися для миття
+							скляних, пластикових, металічних, керамічних та
+							дерев'яних поверхонь.
+						</p>
+					</article>
+					<article
+						title="Сіль для посудомийних машин FINISH 1.5 Кг"
+						class="goods__card product product--2"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/finish-1-5-kh.webp"
+									alt="Сіль для посудомийних машин FINISH 1.5 Кг"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Сіль для посудомийних машин FINISH 1.5 Кг</a
+							>
+							<a
+								href="#"
+								class="product__category"
+							>
+								Для миття посуду
+							</a>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-2-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-2-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-2-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-2-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-2-rate"
+										checked
+									/>
+								</label>
+							</span>
+							<strong class="product__price">105 грн.</strong>
+						</div>
+						<p class="product__description">
+							Покращує роботу посудомийної машини. Пом'якшує воду.
+							Усуває патьоки. Захищає від накипу. Захищає від
+							вапняного нальоту
+						</p>
+					</article>
+					<article
+						title="Каструля BergHOFF Zeno 1.8"
+						class="goods__card product product--3"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/kastrulya-berghoff-zeno-1-8.webp"
+									alt="Каструля BergHOFF Zeno 1.8"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Каструля BergHOFF Zeno 1.8
+							</a>
+							<a
+								href="#"
+								class="product__category"
+								>Посуд</a
+							>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-3-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-3-rate"
+										checked
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-3-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-3-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-3-rate"
+									/>
+								</label>
+							</span>
+							<strong class="product__price"> 1566 грн.</strong>
+						</div>
+						<p class="product__description">
+							Матеріал: Нержавіюча сталь<br />
+							Тип: Традиційна каструля<br />
+							Діаметр: 16 см<br />
+							Кришка: Нержавіюча сталь<br />
+							Тип кріплення ручок: На заклепках<br />
+							Країна-виробник: Бельгія
+						</p>
+					</article>
+					<article
+						title="Чайник для заварювання Krauff 1.2 л"
+						class="goods__card product product--4"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/chaynyk-dlya-zavaryuvannya-krauff-1-2-l.webp"
+									alt="Чайник для заварювання Krauff 1.2 л"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Чайник для заварювання Krauff 1.2 л
+							</a>
+							<a
+								href="#"
+								class="product__category"
+								>Посуд</a
+							>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-4-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-4-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-4-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-4-rate"
+										checked
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-4-rate"
+									/>
+								</label>
+							</span>
+							<strong class="product__price"> 700 грн.</strong>
+						</div>
+						<p class="product__description">
+							Гарний чайник для заварювання відмінно вписується в
+							інтер'єр сучасної кухні, а якщо у нього ще й прозорі
+							стінки, то ви зможете спостерігати за процесом
+							заварювання вашого улюбленого чаю.
+						</p>
+					</article>
+					<article
+						title="Стілець Примтекс Плюс Sylwia CZ-3 Black"
+						class="goods__card product product--5"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/stilets-prymteks-plyus-sylwia-cz-3-black.webp"
+									alt="Стілець Примтекс Плюс Sylwia CZ-3 Black"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Стілець Примтекс Плюс Sylwia CZ-3 Black
+							</a>
+							<a
+								href="#"
+								class="product__category"
+								>Меблі</a
+							>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-5-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-5-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-5-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-5-rate"
+										checked
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-5-rate"
+									/>
+								</label>
+							</span>
+							<strong class="product__price"> 717 грн.</strong>
+						</div>
+						<p class="product__description">
+							Матеріал оббивки: Шкірозамінник<br />
+							Розміри сидіння: 48 х 45 см<br />
+							Країна-виробник товару: Україна
+						</p>
+					</article>
+					<article
+						title="Дитяче ліжечко Верес Соня ЛД6 маятник з ящиком"
+						class="goods__card product product--6"
+					>
+						<div class="product__picture picture">
+							<a
+								href="#"
+								class="picture__link"
+							>
+								<img
+									src="./img/dytyache-lizhechko-veres-sonya-ld6-mayatnyk-z-yashchykom.webp"
+									alt="Дитяче ліжечко Верес Соня ЛД6 маятник з ящиком"
+									class="picture__img"
+								/>
+							</a>
+						</div>
+						<div class="product__main">
+							<a
+								href="#"
+								class="product__name"
+							>
+								Дитяче ліжечко Верес Соня ЛД6 маятник з ящиком
+							</a>
+							<a
+								href="#"
+								class="product__category"
+								>Меблі</a
+							>
+							<span class="product__rate rate">
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--1"
+										type="radio"
+										name="product-6-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--2"
+										type="radio"
+										name="product-6-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--3"
+										type="radio"
+										name="product-6-rate"
+										checked
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--4"
+										type="radio"
+										name="product-6-rate"
+									/>
+								</label>
+								<label class="rate__star">
+									<input
+										class="rate__input rate__input--5"
+										type="radio"
+										name="product-6-rate"
+									/>
+								</label>
+							</span>
+							<strong class="product__price"> 3000 грн.</strong>
+						</div>
+						<p class="product__description">
+							Ліжечко Соня ЛД6 зроблено з натурального дерева. Ця
+							модель ліжечка впишеться в інтер'єр будь-якої
+							дитячої кімнати.
+						</p>
+					</article>
+					<article
+						class="goods__card product product--place"
+					></article>
+					<article
+						class="goods__card product product--place"
+					></article>
+					<article
+						class="goods__card product product--place"
+					></article>
+				</section>
+			</div>
+		</main>
+	</body>
+</html>
